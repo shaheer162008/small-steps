@@ -1,0 +1,227 @@
+{
+  "siteConfig": {
+    "name": "Small Steps",
+    "description": "Premium footwear for every step of your journey",
+    "url": "https://smallsteps.com",
+    "logo": "/logo.png",
+    "colors": {
+      "primary": "black",
+      "secondary": "white",
+      "accent": "gray-500",
+      "success": "green-500",
+      "error": "red-500"
+    }
+  },
+  "navigation": {
+    "main": [
+      {
+        "id": "home",
+        "label": "Home",
+        "href": "/",
+        "isActive": false
+      },
+      {
+        "id": "men",
+        "label": "Men",
+        "href": "/men",
+        "isActive": false
+      },
+      {
+        "id": "women",
+        "label": "Women", 
+        "href": "/women",
+        "isActive": false
+      },
+      {
+        "id": "padel",
+        "label": "Padel",
+        "href": "/padel",
+        "isActive": false
+      },
+      {
+        "id": "new",
+        "label": "New",
+        "href": "/new",
+        "isActive": false
+      },
+      {
+        "id": "special",
+        "label": "Special Prices",
+        "href": "/special",
+        "isActive": false
+      }
+    ],
+    "footer": [
+      {
+        "id": "about",
+        "label": "About",
+        "href": "/about"
+      },
+      {
+        "id": "contact",
+        "label": "Contact",
+        "href": "/contact"
+      },
+      {
+        "id": "terms",
+        "label": "Terms",
+        "href": "/terms"
+      },
+      {
+        "id": "privacy",
+        "label": "Privacy",
+        "href": "/privacy"
+      }
+    ]
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "subtitle": "Welcome to Small Steps",
+        "title": "STEP WITH CONFIDENCE",
+        "description": "Discover our premium collection of footwear designed for comfort, style, and durability. Every step matters, make yours count.",
+        "backgroundColor": "bg-black",
+        "textColor": "text-white",
+        "buttonText": "Explore Collection",
+        "buttonLink": "/new",
+        "badge": {
+          "text": "New Season Collection",
+          "icon": "🔥"
+        }
+      },
+      "features": [
+        {
+          "icon": "check",
+          "text": "Free Shipping"
+        },
+        {
+          "icon": "heart",
+          "text": "30-Day Returns"
+        },
+        {
+          "icon": "shield",
+          "text": "Quality Guarantee"
+        }
+      ]
+    },
+    "collections": {
+      "men": {
+        "title": "STEP UP YOUR GAME",
+        "subtitle": "Men's Collection",
+        "description": "Discover our premium men's footwear collection designed for comfort, style, and performance in every step.",
+        "heroBackgroundColor": "bg-black",
+        "heroTextColor": "text-white",
+        "badge": "MEN'S",
+        "filters": ["All Men's", "Sneakers", "Formal", "Sports", "On Sale", "New Arrivals"],
+        "sortOptions": ["Featured", "Price: Low to High", "Price: High to Low", "Newest", "Best Sellers"]
+      },
+      "women": {
+        "title": "STEP INTO ELEGANCE",
+        "subtitle": "Women's Collection",
+        "description": "Explore our curated women's footwear collection where style meets comfort, designed for the modern woman.",
+        "heroBackgroundColor": "bg-white",
+        "heroTextColor": "text-black",
+        "badge": "WOMEN'S",
+        "filters": ["All Women's", "Heels", "Flats", "Boots", "Sneakers", "On Sale", "New Arrivals"],
+        "sortOptions": ["Featured", "Price: Low to High", "Price: High to Low", "Newest", "Trending"]
+      },
+      "padel": {
+        "title": "DOMINATE THE COURT",
+        "subtitle": "Padel Collection", 
+        "description": "Professional padel footwear engineered for superior grip, agility, and performance on every surface.",
+        "heroBackgroundColor": "bg-white",
+        "heroTextColor": "text-black",
+        "badge": "PADEL",
+        "filters": ["All Padel", "Professional", "Beginner", "Indoor", "Outdoor", "On Sale", "New Arrivals"],
+        "sortOptions": ["Featured", "Price: Low to High", "Price: High to Low", "Newest", "Performance Rating"]
+      },
+      "special": {
+        "title": "SPECIAL PRICES",
+        "subtitle": "Sale Collection",
+        "description": "Discover amazing deals on premium footwear. Limited time offers on our best-selling shoes with up to 50% off.",
+        "heroBackgroundColor": "bg-black",
+        "heroTextColor": "text-white",
+        "badge": "SALE",
+        "filters": ["All Sale Items", "Men's Sale", "Women's Sale", "New Sale Items", "Under $50", "Under $100"],
+        "sortOptions": ["Featured", "Price: Low to High", "Price: High to Low", "Biggest Discount", "Newest"]
+      },
+      "new": {
+        "title": "NEW COLLECTION",
+        "subtitle": "Fresh Arrivals",
+        "description": "Discover our latest arrivals featuring cutting-edge designs and premium comfort for every step of your journey.",
+        "heroBackgroundColor": "bg-black",
+        "heroTextColor": "text-white",
+        "badge": "JUST DROPPED",
+        "filters": ["All New", "Men's New", "Women's New", "Padel New", "This Week", "This Month"],
+        "sortOptions": ["Newest First", "Price: Low to High", "Price: High to Low", "Featured", "Most Popular"]
+      }
+    },
+    "contact": {
+      "hero": {
+        "subtitle": "Get In Touch",
+        "title": "CONTACT US",
+        "description": "We'd love to hear from you. Send us a message and we'll respond as soon as possible.",
+        "backgroundColor": "bg-black",
+        "textColor": "text-white",
+        "badge": "SUPPORT"
+      },
+      "info": {
+        "address": "123 Shoe Street, Fashion District, City 12345",
+        "phone": "+1 (555) 123-4567",
+        "email": "info@smallsteps.com",
+        "hours": "Mon-Fri: 9AM-8PM, Sat-Sun: 10AM-6PM"
+      }
+    }
+  },
+  "newsletter": {
+    "default": {
+      "title": "Stay Updated",
+      "description": "Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.",
+      "backgroundColor": "bg-black",
+      "textColor": "text-white"
+    },
+    "variants": {
+      "men": {
+        "title": "Men's Style Updates",
+        "description": "Get the latest in men's footwear trends, exclusive releases, and style guides delivered to your inbox.",
+        "backgroundColor": "bg-white"
+      },
+      "women": {
+        "title": "Women's Fashion Updates", 
+        "description": "Stay ahead of the fashion curve with exclusive women's footwear collections and style inspiration.",
+        "backgroundColor": "bg-black"
+      },
+      "padel": {
+        "title": "Padel Performance Updates",
+        "description": "Get notified about new padel gear, professional tips, and exclusive tournament-grade equipment releases.",
+        "backgroundColor": "bg-black"
+      },
+      "special": {
+        "title": "Exclusive Sale Alerts",
+        "description": "Be the first to know about flash sales, clearance events, and special discount codes.",
+        "backgroundColor": "bg-white"
+      }
+    }
+  },
+  "social": {
+    "instagram": "https://instagram.com/smallsteps",
+    "facebook": "https://facebook.com/smallsteps",
+    "twitter": "https://twitter.com/smallsteps",
+    "youtube": "https://youtube.com/smallsteps"
+  },
+  "features": {
+    "shipping": {
+      "free": true,
+      "threshold": 50,
+      "message": "Free shipping on orders over $50"
+    },
+    "returns": {
+      "days": 30,
+      "message": "30-day hassle-free returns"
+    },
+    "warranty": {
+      "enabled": true,
+      "message": "Quality guarantee on all products"
+    }
+  }
+}
